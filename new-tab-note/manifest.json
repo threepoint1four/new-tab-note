@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "New Tab Note",
+  "version": "1.2",
+  "description": "One quiet note on every new tab.",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA5wXfdZeXaIGyAYb9LMV+RT9EagjMcpwtzZx0oAMOmVGeYLvNtPyvK43ZUEQHKTPseLhLHFx7N8F/gSq4qYqf+Y+y1NX706X/iAgjfSF/14zRLCbZCYV5PgApjYpbE5unzrUG+n+9DuVTWmMh0zSReDFIT2fv2+c7uxOj+LkqlPWOk+rk0jHLqJUT7Dz6oxQwuqy99F18kOytmsz+8IB8BDXbz1U1evp1f1pC3YaKMeLvQRTYxItyB/Y8LZObvltgepJm7OYtyKO56oFRwqrgm4R1eWKPj9e4K8wDrvEkTdIb4dQaOBUGXiYDEOf40t1v0BNf5KU8flX9VudXhbrekQIDAQAB",
+  "icons": { "128": "icon-dark.png" },
+  "permissions": ["storage"],
+  "chrome_url_overrides": { "newtab": "newtab.html" }
+}

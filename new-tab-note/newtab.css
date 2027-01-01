@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  --page: #181818;
+  --ink: #e6e6e6;
+  --quiet: #8c8c8c;
+  --yale: #00356b;        /* Yale Blue: fills */
+  --yale-light: #286dc0;  /* Yale's lighter blue: thin lines, which vanish on dark in #00356b */
+}
+* { box-sizing: border-box; }
+html { scroll-padding-bottom: 60px; background: var(--page); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font: 400 17px/1.65 system-ui, -apple-system, sans-serif;
+  cursor: text;
+}
+::selection { background: var(--yale); color: #fff; }
+
+#note {
+  max-width: 660px;
+  min-height: 60vh;
+  margin: 0 auto;
+  padding: 14vh 24px 100px 48px;
+  outline: none;
+  caret-color: var(--ink);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.line { position: relative; min-height: 1.65em; }
+.h { font-size: 22px; font-weight: 600; line-height: 1.35; margin: 1.2em 0 .35em; min-height: 1.35em; }
+.h:first-child { margin-top: 0; }
+strong, b { font-weight: 600; color: #fff; }
+a { color: inherit; text-decoration-color: var(--yale-light); text-decoration-thickness: 1.5px; text-underline-offset: 4px; cursor: pointer; }
+a:hover { color: #fff; }
+
+.bullet::before {
+  content: "";
+  position: absolute;
+  left: -17px;
+  top: 12px;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--quiet);
+}
+[data-level="1"] { margin-left: 28px; }
+[data-level="2"] { margin-left: 56px; }
+[data-level="3"] { margin-left: 84px; }
+[data-level="4"] { margin-left: 112px; }
+[data-level="5"] { margin-left: 140px; }
+[data-level="6"] { margin-left: 168px; }
+[data-level="7"] { margin-left: 196px; }
+[data-level="8"] { margin-left: 224px; }
+
+.todo::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 5px;
+  width: 17px;
+  height: 17px;
+  border: 1.5px solid #6e6e6e;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.todo:hover::before { border-color: var(--yale-light); }
+.done { color: var(--quiet); }
+.done::before { background: var(--yale); border-color: var(--yale-light); }
+.done::after {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 8px;
+  width: 5px;
+  height: 9px;
+  border: solid #fff;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(42deg);
+  pointer-events: none;
+}
