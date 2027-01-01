@@ -29,4 +29,7 @@ To update, replace the folder's files and click the reload arrow on the extensio
 
 There is nothing to install. The browser tests drive Google Chrome on macOS with a temporary profile.
 
-The tab icon is Google Chrome's own new tab icon, recoloured. Chrome and its logo are trademarks of Google LLC.
+## License
+
+[MIT](LICENSE), except the tab icon. That is Google Chrome's own new tab icon, recoloured; Chrome and its logo are
+trademarks of Google LLC.
